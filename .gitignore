@@ -28,6 +28,7 @@ wheels/
 venv/
 env/
 ENV/
+.venv/
 
 # IDE
 .vscode/
@@ -36,13 +37,16 @@ ENV/
 *.swo
 *~
 
-# Test outputs and logs
+# 测试产物与日志
 test_output*.png
 app.log
 temp_ocr/
+test_ocr.py
+test_ocr_simple.py
+test_pipeline.py
 
-# Local config (optional)
-# config.json
+# 本地配置（每个人的 Tesseract 路径不同）
+config.json
 
 # OS
 .DS_Store

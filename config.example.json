@@ -1,5 +1,5 @@
 {
-  "tesseract_path": "D:\\develop\\python.project\\tesseract.exe",
+  "tesseract_path": "C:\\Program Files\\Tesseract-OCR\\tesseract.exe",
   "source_lang": "en",
   "target_lang": "zh-CN",
   "ocr_confidence_threshold": 30,
