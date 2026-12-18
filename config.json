@@ -1,0 +1,14 @@
+{
+  "tesseract_path": "D:\\develop\\python.project\\tesseract.exe",
+  "source_lang": "en",
+  "target_lang": "zh-CN",
+  "ocr_confidence_threshold": 30,
+  "overlay_bg_color": "#FFFFFF",
+  "overlay_text_color": "#000000",
+  "overlay_padding": 2,
+  "window_width": 1200,
+  "window_height": 800,
+  "hotkey": "ctrl+shift+t",
+  "auto_translate_paste": true,
+  "history_max": 50
+}
